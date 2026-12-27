@@ -1,0 +1,7 @@
+name: ara5367
+version: 1.0.0
+description: ARA 5367 Chronicler Personal Creativity mind agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
